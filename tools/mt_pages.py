@@ -54,6 +54,9 @@ ASSETS = [
     ("Creature", "Ferret Rig", "Bluetape Rigging",
      "https://public-files.gumroad.com/8j1mdnivdlh24oadspabho9l6r3d",
      "https://renderdemartes.gumroad.com/l/ferret-rig"),
+    ("Character", "David Rig", "Bluetape Rigging Studio",
+     "https://public-files.gumroad.com/n0hci9b0rlgpeuo4mxmhob3quc3p",
+     "https://renderdemartes.gumroad.com/l/david-rig"),
 ]
 
 
